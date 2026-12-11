@@ -89,37 +89,37 @@ Linux • Git • GitHub • GitHub Actions (CI/CD) • AWS (deployment fundamen
 <!--START_SECTION:github_stats-->
 ## 📊 GitHub Analytics
 
-**Total Commits:** 667
+**Total Commits:** 260
 
 **I'm a Day 🦉**
 
 ```text
-🌞 Morning       92 commits  █████░░░░░░░░░░░░░░░░░░░░  13.79 %
-🌆 Day          420 commits  █████████████████████████  62.97 %
-🌃 Evening      117 commits  ███████░░░░░░░░░░░░░░░░░░  17.54 %
-🌙 Night         38 commits  ██░░░░░░░░░░░░░░░░░░░░░░░   5.70 %
+🌞 Morning       32 commits  ████░░░░░░░░░░░░░░░░░░░░░  12.31 %
+🌆 Day          186 commits  █████████████████████████  71.54 %
+🌃 Evening       40 commits  █████░░░░░░░░░░░░░░░░░░░░  15.38 %
+🌙 Night          2 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.77 %
 ```
 
-📅 **I'm Most Productive on Wednesday**
+📅 **I'm Most Productive on Thursday**
 
 ```text
-Monday          87 commits  ███████████████████░░░░░░  13.04 %
-Tuesday         99 commits  ██████████████████████░░░  14.84 %
-Wednesday      115 commits  █████████████████████████  17.24 %
-Thursday       113 commits  █████████████████████████  16.94 %
-Friday          83 commits  ██████████████████░░░░░░░  12.44 %
-Saturday       102 commits  ██████████████████████░░░  15.29 %
-Sunday          68 commits  ███████████████░░░░░░░░░░  10.19 %
+Monday           9 commits  ███░░░░░░░░░░░░░░░░░░░░░░   3.46 %
+Tuesday         17 commits  ██████░░░░░░░░░░░░░░░░░░░   6.54 %
+Wednesday       64 commits  █████████████████████░░░░  24.62 %
+Thursday        76 commits  █████████████████████████  29.23 %
+Friday          40 commits  █████████████░░░░░░░░░░░░  15.38 %
+Saturday        43 commits  ██████████████░░░░░░░░░░░  16.54 %
+Sunday          11 commits  ████░░░░░░░░░░░░░░░░░░░░░   4.23 %
 ```
 
 💻 **Language Usage**
 
 ```text
-Python        220744924 bytes  █████████████████████████  85.38 %
-TypeScript    14270346 bytes  ██░░░░░░░░░░░░░░░░░░░░░░░   5.52 %
-Other         11927144 bytes  █░░░░░░░░░░░░░░░░░░░░░░░░   4.61 %
-C++           10373312 bytes  █░░░░░░░░░░░░░░░░░░░░░░░░   4.01 %
-C             1222710 bytes  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.47 %
+Python        220500906 bytes  █████████████████████████  89.25 %
+C++           10373312 bytes  █░░░░░░░░░░░░░░░░░░░░░░░░   4.20 %
+Other         8795553 bytes  █░░░░░░░░░░░░░░░░░░░░░░░░   3.56 %
+TypeScript    6166162 bytes  █░░░░░░░░░░░░░░░░░░░░░░░░   2.50 %
+C             1222710 bytes  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.49 %
 ```
 <!--END_SECTION:github_stats-->
 
